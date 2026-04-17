@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Spoli Agency | Em breve</title>
+  <meta name="description" content="Em breve, novos conteudos da Spoli Agency. Siga o perfil no Instagram para acompanhar as novidades.">
+  <style>
+    :root {
+      --ink: #111514;
+      --white: #ffffff;
+      --soft: #f5fbf7;
+      --mint: #d7f4e4;
+      --green: #0f766e;
+      --green-dark: #0b4f49;
+      --rose: #d94672;
+      --yellow: #f4cf4f;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color-scheme: light;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      color: var(--white);
+      background: var(--ink);
+      letter-spacing: 0;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    .page {
+      position: relative;
+      min-height: 100vh;
+      display: grid;
+      align-items: center;
+      overflow: hidden;
+    }
+
+    .page::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(90deg, rgba(17, 21, 20, 0.88), rgba(17, 21, 20, 0.58)),
+        url("https://images.unsplash.com/photo-1557804506-669a67965ba0?auto=format&fit=crop&w=1800&q=82") center/cover;
+      transform: scale(1.02);
+    }
+
+    .page::after {
+      content: "";
+      position: absolute;
+      inset: auto 0 0;
+      height: 10px;
+      background: linear-gradient(90deg, var(--green), var(--rose), var(--yellow));
+    }
+
+    .content {
+      position: relative;
+      width: min(1040px, calc(100% - 32px));
+      margin: 0 auto;
+      padding: 72px 0;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 44px;
+      text-decoration: none;
+      font-weight: 800;
+    }
+
+    .brand-mark {
+      width: 44px;
+      height: 44px;
+      border-radius: 8px;
+      display: grid;
+      place-items: center;
+      background: var(--white);
+      color: var(--ink);
+      font-weight: 900;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      margin: 0 0 18px;
+      color: var(--mint);
+      font-size: 14px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0;
+    }
+
+    .eyebrow::before {
+      content: "";
+      width: 30px;
+      height: 3px;
+      border-radius: 2px;
+      background: var(--yellow);
+    }
+
+    h1 {
+      max-width: 760px;
+      margin: 0;
+      font-size: 84px;
+      line-height: 0.95;
+      letter-spacing: 0;
+    }
+
+    .copy {
+      max-width: 580px;
+      margin: 24px 0 0;
+      color: rgba(255, 255, 255, 0.84);
+      font-size: 20px;
+      line-height: 1.55;
+    }
+
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 32px;
+    }
+
+    .button {
+      min-height: 52px;
+      border-radius: 8px;
+      padding: 0 22px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      text-decoration: none;
+      font-weight: 900;
+      letter-spacing: 0;
+    }
+
+    .button-primary {
+      background: var(--yellow);
+      color: var(--ink);
+    }
+
+    .button-secondary {
+      border: 1px solid rgba(255, 255, 255, 0.36);
+      background: rgba(255, 255, 255, 0.12);
+      color: var(--white);
+    }
+
+    .note {
+      max-width: 520px;
+      margin-top: 52px;
+      padding-top: 20px;
+      border-top: 1px solid rgba(255, 255, 255, 0.24);
+      color: rgba(255, 255, 255, 0.72);
+      line-height: 1.55;
+    }
+
+    @media (max-width: 720px) {
+      .content {
+        padding: 48px 0 64px;
+      }
+
+      .brand {
+        margin-bottom: 34px;
+      }
+
+      h1 {
+        font-size: 54px;
+      }
+
+      .copy {
+        font-size: 18px;
+      }
+    }
+
+    @media (max-width: 420px) {
+      h1 {
+        font-size: 42px;
+      }
+
+      .button {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <section class="content" aria-label="Em breve">
+      <a class="brand" href="https://instagram.com/spoliagency" target="_blank" rel="noreferrer">
+        <span class="brand-mark">S</span>
+        <span>Spoli Agency</span>
+      </a>
+
+      <p class="eyebrow">Em breve</p>
+      <h1>Mais novidades chegando por aqui.</h1>
+      <p class="copy">Novos conteudos gratuitos, materiais de apoio e ideias praticas para automacao, vendas e captacao de leads.</p>
+
+      <div class="actions">
+        <a class="button button-primary" href="https://instagram.com/spoliagency" target="_blank" rel="noreferrer">Seguir no Instagram</a>
+        <a class="button button-secondary" href="https://spoliagency.github.io/insta-spoli-agency/">Abrir guia gratuito</a>
+      </div>
+
+      <p class="note">Acompanhe o perfil para receber os proximos materiais assim que forem publicados.</p>
+    </section>
+  </main>
+</body>
+</html>
